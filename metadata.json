@@ -1,0 +1,6 @@
+{
+  "name": "Biva Connect",
+  "description": "Original social communication, messaging, voice and video calling, and media sharing Android app by Robin Bro 69.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

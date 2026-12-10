@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Biva Connect</string>
+    <string name="tagline">নির্ভরযোগ্য গ্লোবাল মেসেজিং, এইচডি ও লো-ডেটা কল এবং স্টোরি</string>
+    <string name="created_by_founder">Created by Robin Bro 69</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_chats">চ্যাট</string>
+    <string name="nav_calls">কল</string>
+    <string name="nav_contacts">যোগাযোগ</string>
+    <string name="nav_profile">প্রোফাইল</string>
+</resources>

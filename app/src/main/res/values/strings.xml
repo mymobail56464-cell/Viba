@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Biva Connect</string>
+    <string name="tagline">Reliable global messaging, HD and low-data calls, and creator stories.</string>
+    <string name="created_by_founder">Created by Robin Bro 69</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_chats">Chats</string>
+    <string name="nav_calls">Calls</string>
+    <string name="nav_contacts">Contacts</string>
+    <string name="nav_profile">Profile</string>
+</resources>
